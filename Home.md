@@ -31,6 +31,8 @@ Pour plus d'information sur le protocole xPL, consulter [Wikipédia](http://fr.w
 
 >Il gère aussi les paramètres -start, -stop et -restart ce qui lui permet de s'intégrer facilement dans les divers systèmes de démarrage de daemon sous Linux.
 
+## Utilisation
+
 ## Paramétrage
 BlaBlaBla
 **Exemple de fichier**
