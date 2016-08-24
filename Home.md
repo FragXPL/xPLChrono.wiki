@@ -12,26 +12,44 @@ Pour plus d'information sur le protocole xPL, consulter [Wikipédia](http://fr.w
 ## Installation
 >Si la machine héberge plusieurs services xPL, il faut installer un HubxPL et s'assurer qu'il démarre en premier.
 
->### Sous Windows
->Le service Windows embarque son système d'installation en tant que service. Une fois copié dans le dossier C:\Program Files\Fragxpl, il faut taper dans une invite de commande en mode administrateur :
+### Sous Windows
+Le service Windows embarque son système d'installation en tant que service. Une fois copié dans le dossier C:\Program Files\Fragxpl, il faut taper dans une invite de commande en mode administrateur :
 
     c:
     cd "Program Files\Fragxpl"
     xPLChrono /install
     exit
 
->Le service est alors inscrit dans le gestionnaire de service de Windows. Il faut maintenant le démarrer. Pour cela cliquer sur `Démarrer -> Panneau de configuration -> Outils d'administration -> Services`, le sélectionner dans la liste, puis cliquer sur Démarrer. Eventuellement fixer le type de démarrage sur automatique pour que le service se lance au démarrage de la machine.
+Le service est alors inscrit dans le gestionnaire de service de Windows. Il faut maintenant le démarrer. Pour cela cliquer sur `Démarrer -> Panneau de configuration -> Outils d'administration -> Services`, le sélectionner dans la liste, puis cliquer sur Démarrer. Eventuellement fixer le type de démarrage sur automatique pour que le service se lance au démarrage de la machine.
 
->Il est aussi possible de tester le service sans l'installer avec la ligne de commande `xPLChrono -Console`
+Il est aussi possible de tester le service sans l'installer avec la ligne de commande `xPLChrono -Console`
 
->Pour désinstaller le service taper la ligne de commande `xPLChrono -Remove`
+Pour désinstaller le service taper la ligne de commande `xPLChrono -Remove`
 
->### Sous Linux
->Une fois copié dans le dossier /home/fragxpl, le daemon peut être lancé avec la commande `./xPLChrono -console`.
+### Sous Linux
+Une fois copié dans le dossier /home/fragxpl, le daemon peut être lancé avec la commande `./xPLChrono -console`.
 
->Il gère aussi les paramètres -start, -stop et -restart ce qui lui permet de s'intégrer facilement dans les divers systèmes de démarrage de daemon sous Linux.
+Il gère aussi les paramètres -start, -stop et -restart ce qui lui permet de s'intégrer facilement dans les divers systèmes de démarrage de daemon sous Linux.
 
 ## Utilisation
+La première étape consiste à définir les compteurs. Ces derniers sont possèdent 6 propriétés :
+ - configname : Le nom du compteur
+ - source : Le nom du device à observer, sous la forme Vendor-Device.Instance:ID.
+ - unit : L'unité du compteur (HOUR/MINUTE/SECONDE)
+ - resetperiod : Au bout de combien de temps faut-il le remettre à zéro (facultatif)
+ - resetunit : L'unité pour le temps de remise à zéro (MINUTE/HOUR/DAY/MONTH/YEAR).
+ - savevalue : Mettre à 1 pour stocker la valeur du compteur sur le disque.
+
+Exemple : 
+ - configname = Sauna
+ - source = fragxpl-onewire.sauna:chauffage.
+ - unit = HOUR
+ - resetperiod = 1
+ - resetunit = MONTH
+ - savevalue = 0
+
+Ce compteur permet de savoir combien d'heure le sauna à chauffé sur le mois en cours.
+Tant que le sauna est en chauffe, le deamon va envoyer des messages xPL sensor.basic de type count en précisant la valeur current (le temps de chauffe cumulé sur le mois) et la valeur units (l'unité).
 
 ## Paramétrage
 BlaBlaBla
