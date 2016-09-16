@@ -80,6 +80,7 @@ Exemple :
  - config.app, config.list, config.current
  - advanceconfig.list, advanceconfig.current
  - sensor.basic(device type : count) 
+
 ### Messages entrant
  - hbeat.request
  - config.list, config.response, config.current
