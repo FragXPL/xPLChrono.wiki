@@ -75,7 +75,13 @@ Exemple :
     savevalue = 0
 
 ## Messages xPL supportés
->BlaBlaBla
->### Messages standards
->### Configuration
->### Configuration avancée
+### Messages sortant
+ - hbeat.app, hbeat.end
+ - config.app, config.list, config.current
+ - advanceconfig.list, advanceconfig.current
+ - sensor.basic(device type : count) 
+### Messages entrant
+ - hbeat.request
+ - config.list, config.response, config.current
+ - advanceconfig.list, advanceconfig.current
+ - sensor.request(device type : count)
