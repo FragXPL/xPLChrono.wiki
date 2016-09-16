@@ -52,10 +52,27 @@ Ce compteur permet de savoir combien d'heure le sauna à chauffé sur le mois en
 Tant que le sauna est en chauffe, le deamon va envoyer des messages xPL sensor.basic de type count en précisant la valeur current (le temps de chauffe cumulé sur le mois) et la valeur units (l'unité).
 
 ## Paramétrage du daemon
-Le paramétrage du daemon se fait soit par message xPL soit en éditant le fichier de configuration. Pour plus de détails sur les différentes options consulter [le wiki de la librairie C++ XPL](https://github.com/FragJage/xPLLib/wiki).
+Le paramétrage du daemon se fait : 
+ - soit par message xPL de classe config
+ - soit en utilisant le site de démonstration du [projet xPLWebApi] (https://github.com/FragJage/xPLWebApi)
+ - soit en éditant le fichier de configuration. 
+Pour plus de détails sur les différentes options consulter la section paramétrage du [wiki de la librairie C++ xPLLib](https://github.com/FragJage/xPLLib/wiki).
 
-## Paramétrage des compteur
+## Paramétrage des compteurs
+Le paramétrage des compteurs se fait : 
+ - soit par message xPL de classe advanceconfig, pour plus de détails sur cette classe de message consulter le [wiki de la librairie C++ xPLLib](https://github.com/FragJage/xPLLib/wiki).
+ - soit en utilisant le site de démonstration du [projet xPLWebApi] (https://github.com/FragJage/xPLWebApi)
+ - soit en éditant le fichier de configuration
 
+Pour le fichier de configuration, il suffit de créer une nouvelle section par compteur, le nom de la section étant le nom du compteur et de renseigner les 5 propriétés :  source, unit, resetperiod, resetunit, savevalue.
+Exemple :
+`[Sauna]
+source = fragxpl-onewire.sauna:chauffage.
+unit = HOUR
+resetperiod = 1
+resetunit = MONTH
+savevalue = 0
+`
 ## Messages xPL supportés
 >BlaBlaBla
 >### Messages standards
