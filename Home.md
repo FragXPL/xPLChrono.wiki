@@ -51,9 +51,10 @@ Exemple :
 Ce compteur permet de savoir combien d'heure le sauna à chauffé sur le mois en cours.
 Tant que le sauna est en chauffe, le deamon va envoyer des messages xPL sensor.basic de type count en précisant la valeur current (le temps de chauffe cumulé sur le mois) et la valeur units (l'unité).
 
-## Paramétrage
-BlaBlaBla
-**Exemple de fichier**
+## Paramétrage du daemon
+Le paramétrage du daemon se fait soit par message xPL soit en éditant le fichier de configuration. Pour plus de détails sur les différentes options consulter [le wiki de la librairie C++ XPL](https://github.com/FragJage/xPLLib/wiki).
+
+## Paramétrage des compteur
 
 ## Messages xPL supportés
 >BlaBlaBla
