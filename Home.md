@@ -78,7 +78,7 @@ Exemple :
 ### Messages sortant
  - hbeat.app, hbeat.end
  - config.app, config.list, config.current
- - advanceconfig.list, advanceconfig.current
+ - advanceconfig.list, advanceconfig.current (plus de détails sur cette classe sur le [wiki de la librairie C++ xPLLib](https://github.com/FragJage/xPLLib/wiki))
  - sensor.basic(device type : count) 
 
 ### Messages entrant
