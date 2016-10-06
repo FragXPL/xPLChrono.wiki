@@ -56,7 +56,7 @@ Le paramétrage du daemon se fait :
  - soit par message xPL de classe config
  - soit en utilisant le site de démonstration du [projet xPLWebApi] (https://github.com/FragJage/xPLWebApi)
  - soit en éditant le fichier de configuration. 
-Pour plus de détails sur les différentes options consulter la section paramétrage du [wiki de la librairie C++ xPLLib](https://github.com/FragJage/xPLLib/wiki).
+Pour plus de détails sur les différentes options consulter [la page stockage des paramètres du wiki de la librairie C++ xPLLib](https://github.com/FragJage/xPLLib/wiki/Stockage-des-param%C3%A8tres).
 
 ## Paramétrage des compteurs
 Le paramétrage des compteurs se fait : 
@@ -73,6 +73,8 @@ Exemple :
     resetperiod = 1
     resetunit = MONTH
     savevalue = 0
+
+Pour plus d'informations consulter [la page stockage des paramètres du wiki de la librairie C++ xPLLib](https://github.com/FragJage/xPLLib/wiki/Stockage-des-param%C3%A8tres).
 
 ## Messages xPL supportés
 ### Messages sortant
