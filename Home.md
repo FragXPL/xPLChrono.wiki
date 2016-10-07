@@ -56,6 +56,7 @@ Le paramétrage du daemon se fait :
  - soit par message xPL de classe config
  - soit en utilisant le site de démonstration du [projet xPLWebApi] (https://github.com/FragJage/xPLWebApi)
  - soit en éditant le fichier de configuration. 
+
 Pour plus de détails sur les différentes options consulter le chapitre Classe xPLDevCfg de [la page stockage des paramètres du wiki de la librairie C++ xPLLib](https://github.com/FragJage/xPLLib/wiki/Stockage-des-param%C3%A8tres).
 
 ## Paramétrage des compteurs
