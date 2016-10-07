@@ -82,10 +82,10 @@ Pour plus d'informations consulter [la page stockage des paramètres du wiki de 
  - hbeat.app, hbeat.end
  - config.app, config.list, config.current
  - advanceconfig.list, advanceconfig.current (plus de détails sur cette classe sur le [wiki de la librairie C++ xPLLib](https://github.com/FragJage/xPLLib/wiki))
- - sensor.basic(device type : count) 
+ - sensor.basic (device type : count) 
 
 ### Messages entrant
  - hbeat.request
  - config.list, config.response, config.current
  - advanceconfig.list, advanceconfig.current
- - sensor.request(device type : count)
+ - sensor.request (device type : count)
